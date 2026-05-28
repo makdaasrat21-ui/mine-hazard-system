@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Mine Hazard GIS System</title>
+
+    <!-- Leaflet -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <button id="manualBtn">User Manual</button>
+
+    <div id="manualPanel">
+        <h2>User Manual</h2>
+        <p>Click anywhere on the map to analyze hazard risk.</p>
+        <p>The system calculates risk using GIS-based factors.</p>
+        <p>Risk levels: LOW, MEDIUM, HIGH, VERY HIGH.</p>
+        <button onclick="closeManual()">Close</button>
+    </div>
+
+    <div id="map"></div>
+
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>

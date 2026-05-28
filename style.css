@@ -1,0 +1,35 @@
+body {
+    margin: 0;
+    font-family: Arial;
+}
+
+#map {
+    height: 100vh;
+    width: 100%;
+}
+
+/* Manual button */
+#manualBtn {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    z-index: 9999;
+    padding: 10px;
+    background: #1565c0;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+/* Manual panel */
+#manualPanel {
+    position: absolute;
+    top: 60px;
+    left: 10px;
+    width: 260px;
+    background: white;
+    padding: 15px;
+    display: none;
+    z-index: 9999;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
